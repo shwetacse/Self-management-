@@ -1,0 +1,6 @@
+remotion-main/
+remotion-main.zip
+node_modules/
+.vercel/
+*.log
+*.zip
